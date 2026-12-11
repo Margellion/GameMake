@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dsp37j5dpi64f"]
+
+[ext_resource type="Script" uid="uid://jhm8rcmyvyp6" path="res://menu.gd" id="1_lti8b"]
+
+[node name="Menu" type="CanvasLayer" unique_id=949172674]
+script = ExtResource("1_lti8b")

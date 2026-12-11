@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://didpcyc8lvuu0"]
+
+[ext_resource type="Script" uid="uid://bygps066k6xfj" path="res://world.gd" id="1_c6gwx"]
+
+[node name="Node3D" type="Node3D" unique_id=115773183]
+script = ExtResource("1_c6gwx")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1712058850]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true

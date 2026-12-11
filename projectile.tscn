@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://br217n7h7myr0"]
+
+[ext_resource type="Script" uid="uid://dew3atqjso2m3" path="res://projectile.gd" id="1_a85iw"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_mti6b"]
+radius = 0.2
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_4kxuq"]
+radius = 0.2
+
+[node name="Projectile" type="Area3D" unique_id=362393667]
+transform = Transform3D(-0.006742146, 0.99997735, 0, -0.99997735, -0.006742146, 0, 0, 0, 1, 0.24078903, 0.20460296, 0)
+script = ExtResource("1_a85iw")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1132849200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21451615, -0.23932527, 0)
+mesh = SubResource("SphereMesh_mti6b")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1331782313]
+shape = SubResource("SphereShape3D_4kxuq")
